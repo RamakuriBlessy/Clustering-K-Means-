@@ -1,0 +1,80 @@
+# TASK 10: K-MEANS CLUSTERING DOCUMENTATION
+
+## 1. Introduction
+
+Clustering is an unsupervised machine learning technique used to group similar data points. K-Means is one of the most popular clustering algorithms.
+
+## 2. Objective
+
+To segment mall customers based on their annual income and spending score.
+
+## 3. Dataset Description
+
+The dataset contains customer information including:
+
+* Customer ID
+* Gender
+* Age
+* Annual Income
+* Spending Score
+
+## 4. Methodology
+
+### Step 1: Data Loading
+
+Dataset is loaded using Pandas.
+
+### Step 2: Feature Selection
+
+Selected:
+
+* Annual Income
+* Spending Score
+
+### Step 3: Elbow Method
+
+Used to determine optimal number of clusters (K).
+
+### Step 4: Model Training
+
+Applied K-Means clustering algorithm.
+
+### Step 5: Cluster Assignment
+
+Each customer is assigned to a cluster.
+
+### Step 6: Visualization
+
+Clusters and centroids are plotted using Matplotlib.
+
+## 5. Results
+
+* Optimal clusters identified using Elbow Method
+* Customers grouped into 5 clusters
+* Clear segmentation observed
+
+## 6. Applications
+
+* Customer segmentation
+* Targeted marketing
+* Business strategy planning
+
+## 7. Advantages of K-Means
+
+* Simple and fast
+* Works well for large datasets
+
+## 8. Limitations
+
+* Requires choosing K
+* Sensitive to initial centroid selection
+
+## 9. Conclusion
+
+K-Means successfully identified patterns in customer behavior and grouped them effectively.
+
+## 10. Future Improvements
+
+* Use more features
+* Apply advanced clustering algorithms like DBSCAN
+* Improve visualization techniques
